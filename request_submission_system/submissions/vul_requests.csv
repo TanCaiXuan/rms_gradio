@@ -1,0 +1,2 @@
+timestamp,request_id,name,email,department,designation,type,previous_request_id,host_type,host_version,vuln_name,reason,workaround,cve_list,hos_attachment
+2025-11-28 15:59:44.426838,VDR87680,sfdsfds,dsfsd,fdsfdsf,dsfdsfdsfd,New,,Endpoint,fsdfds,fdsfds,fsdfsdf,fsdfsdf,"[{'CVE': 'C', 'CVSS': 'V', 'Severity': 'Unknown'}, {'CVE': 'C', 'CVSS': 'V', 'Severity': 'Unknown'}, {'CVE': 'S', 'CVSS': 'e', 'Severity': 'Unknown'}]",submissions/images/vdr\vdr_sfdsfds_20251128155943.png
